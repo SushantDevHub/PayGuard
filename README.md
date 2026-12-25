@@ -1,6 +1,6 @@
-# PayGuard Investor Demo — refreshed prototype
+# PayGuard Demo — refreshed prototype
 
-A responsive React/Vite investor prototype for the stale UPI QR payment scenario.
+A responsive React/Vite prototype for the stale UPI QR payment scenario.
 
 ## Run locally (Windows / PowerShell)
 
@@ -27,7 +27,7 @@ npm run dev
 6. Click **Clear old payment & scan Merchant B QR**. The old session is cleared and the app returns to the QR scan screen with Merchant B selected.
 7. Review the new merchant and amount, then simulate the payment if you want to show the success state.
 
-Use the investor demo controls on the right to replay the scenario. **Reset demo** returns everything to the starting state.
+Use the demo controls on the right to replay the scenario. **Reset demo** returns everything to the starting state.
 
 ## Important limitations
 
