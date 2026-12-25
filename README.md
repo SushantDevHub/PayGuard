@@ -1,6 +1,6 @@
-# PayGuard Demo — refreshed prototype
+# PayGuard Demo — DETECT → RECONFIRM → PROTECT
 
-A responsive React/Vite prototype for the stale UPI QR payment scenario.
+A smarter way to prevent payment-session mistakes.
 
 ## Run locally (Windows / PowerShell)
 
