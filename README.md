@@ -17,7 +17,7 @@ npm run dev
 
 > If PowerShell says `package.json` cannot be found, you are one folder too high or too low. Run `dir` and make sure `package.json` is listed before running `npm install`.
 
-## Investor walkthrough: Merchant A → Merchant B
+## Merchant A → Merchant B
 
 1. Start at **Green Basket Market (Merchant A)**, keep the amount at ₹500, and click **Review payment**.
 2. Click **Minimize app**.
